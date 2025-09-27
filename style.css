@@ -1,0 +1,27 @@
+
+#canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: #dbdbdb;
+}
+#shapePolygonCount {
+    position: absolute;
+    top: 92.5%;
+    left: 20px;
+}
+#label {
+    position: absolute;
+    top: 92.5%;
+    left: 170px;
+}
+#radiantLevel {
+    position: absolute;
+    top: 95%;
+    left: 170px
+}
+#radiantLevelSlider {
+    position: absolute;
+    top: 95%;
+    left: 20px;
+}
